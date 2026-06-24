@@ -17,4 +17,4 @@ regex>=2022.1.18
 requests>=2.28.0  # For scraping Bangla text data
 
 # Development tools
-pytest>=7.0.0  # For testing our chaos
+pytest>=9.1.1  # For testing our chaos
